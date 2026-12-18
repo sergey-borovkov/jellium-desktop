@@ -38,6 +38,7 @@ jobs:
 
       - name: Install dependencies
         run: |
+          brew install --skip-link python@3.15
           brew install \
             meson \
             ninja \
